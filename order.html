@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>הזמנה חדשה | Renana Balloon 🎈</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="order.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <img src="assets/images/logo.png" alt="Renana Balloon Logo">
+            <h1>Renana Balloon</h1>
+        </div>
+        <nav>
+            <a href="index.html">בית</a>
+            <a href="gallery.html">גלריה</a>
+            <a href="about.html">אודות</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="order-section">
+            <h2>בחרו את סוג העיצוב 🎨</h2>
+            <p>בחרו את סוג הבלונים הרצוי כדי להמשיך להזמנה אישית</p>
+
+            <div class="design-grid">
+                <div class="design-card" data-shape="stand">
+                    <img src="images/wall.jpg" alt="מעמד בלונים">
+                    <h4>מעמד בלונים</h4>
+                </div>
+
+                <div class="design-card" data-shape="arch">
+                    <img src="images/gift.jpg" alt="קשת בלונים">
+                    <h4>קשת בלונים</h4>
+                </div>
+
+                <div class="design-card" data-shape="gate">
+                    <img src="images/rools.jpg" alt="שער בלונים">
+                    <h4>שער בלונים</h4>
+                </div>
+
+                <div class="design-card" data-shape="heart">
+                    <img src="images/roll.jpg" alt="לב בלונים">
+                    <h4>לב בלונים</h4>
+                </div>
+            </div>
+
+            <!-- שלב 2: בחירת צבעים וסוג בלונים -->
+            <div class="options" id="options" style="display:none;">
+                <h3>בחרו צבעים וסוג בלונים</h3>
+                <label for="balloonType">סוג בלונים:</label>
+                <select id="balloonType">
+                    <option value="">-- בחרו סוג --</option>
+                    <option value="latex">לטקס</option>
+                    <option value="chrome">כרום</option>
+                    <option value="transparent">שקוף</option>
+                </select>
+
+                <label for="colorSelect">צבעים:</label>
+                <input type="color" id="colorSelect" value="#ff7eb9">
+
+                <div class="price-box">
+                    <p>סה״כ מחיר:</p>
+                    <h3 id="totalPrice">0 ₪</h3>
+                </div>
+
+                <button id="sendOrderBtn">שליחה ב־WhatsApp</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Renana Balloon | כל הזכויות שמורות 🎈</p>
+    </footer>
+
+    <script src="order.js"></script>
+</body>
+
+</html>

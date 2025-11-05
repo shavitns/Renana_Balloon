@@ -1,0 +1,74 @@
+.order-section {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.design-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin: 30px auto;
+    max-width: 900px;
+}
+
+.design-card {
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.design-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 20px 20px 0 0;
+}
+
+.design-card h4 {
+    margin: 10px 0 15px;
+    color: #d63384;
+}
+
+.design-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+.design-card.selected {
+    border: 3px solid #ff7eb9;
+    transform: scale(1.03);
+}
+
+.options {
+    background: #fff7fa;
+    border-radius: 20px;
+    padding: 20px;
+    max-width: 400px;
+    margin: 30px auto;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.options select,
+.options input {
+    margin: 10px 0;
+    padding: 8px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+#sendOrderBtn {
+    background-color: #ff7eb9;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#sendOrderBtn:hover {
+    background-color: #ff5fa7;
+}

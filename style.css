@@ -1,0 +1,178 @@
+/* 🌸 עיצוב כללי */
+@import url('https://fonts.googleapis.com/css2?family=Varela+Round&display=swap');
+
+body {
+    font-family: 'Varela Round', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #fffafc;
+    color: #333;
+    direction: rtl;
+}
+
+/* כותרת עליונה */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(90deg, #ffb7d5, #aee1ff);
+    padding: 10px 25px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    height: 50px;
+    width: auto;
+    border-radius: 10px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    margin: 0 10px;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: #d63384;
+}
+
+/* אזור פתיחה (Hero) */
+.hero {
+    position: relative;
+    text-align: center;
+    overflow: hidden;
+    min-height: 350px;
+    /* כדי שיהיה גובה גם אם התמונה לא נטענת */
+    background: linear-gradient(180deg, #ffe2f2, #aee1ff);
+}
+
+.hero-image {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    filter: brightness(80%);
+    border-radius: 0 0 20px 20px;
+}
+
+.hero-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #fff;
+    text-shadow: 0 0 10px rgba(0, 0, 0, 0.6);
+}
+
+.hero-text h2 {
+    font-size: 2em;
+    margin: 0;
+}
+
+.hero-text p {
+    margin: 10px 0 20px;
+    font-size: 1.2em;
+}
+
+.hero-text button {
+    background-color: #ff7eb9;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 30px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero-text button:hover {
+    background-color: #ff5fa7;
+}
+
+/* כרטיסי יתרונות (Features) */
+#features {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #fff;
+}
+
+#features h3 {
+    color: #d63384;
+    margin-bottom: 30px;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.feature-card {
+    background: #fdf4ff;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+
+.feature-card img {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 10px;
+}
+
+/* כותרת תחתונה */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #ffeff8;
+    color: #444;
+    border-top: 2px solid #ffc0cb;
+    margin-top: 40px;
+}
+
+footer a {
+    color: #d63384;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* רספונסיביות */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        margin-top: 10px;
+    }
+
+    .hero-text h2 {
+        font-size: 1.5em;
+    }
+
+    .hero-text p {
+        font-size: 1em;
+    }
+}
